@@ -2,7 +2,7 @@ FROM alpine:3.24.4
 
 LABEL maintainer="Amin Vakil <info@aminvakil.com>"
 
-ENV SQUID_VERSION=7.6-r0
+ENV SQUID_VERSION=7.8-r0
 
 RUN apk add --no-cache squid="$SQUID_VERSION" && \
     set -x \
